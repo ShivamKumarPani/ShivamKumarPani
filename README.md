@@ -119,10 +119,8 @@ I enjoy turning ideas into clean, usable web products. My focus is on **Full Sta
  
 | Project | Description | Stack |
 |---|---|---|
-| [**GDG Fest 2026**](https://github.com/ShivamKumarPani/gdg-fest-2026) | *Yahan project ka 1-line description likho* | `HTML` `CSS` `JavaScript` |
-| [**My First Project**](https://github.com/ShivamKumarPani/My-First-Project) | *Yahan project ka 1-line description likho* | `HTML` `CSS` `JavaScript` |
- 
-> 💡 Table ke description aur stack apne actual project ke hisaab se update kar lena.
+| [**GDG Fest 2026**](https://github.com/ShivamKumarPani/gdg-fest-2026) | An interactive festival website designed to showcase event schedules, registrations, FAQs, and personalized event planning. | `HTML` `CSS` `JavaScript` |
+| [**My First Project**](https://github.com/ShivamKumarPani/My-First-Project) | A beginner-friendly school website built with HTML, showcasing school information through a simple and user-friendly interface. | `HTML` `CSS` `JavaScript` |
  
 ---
  
