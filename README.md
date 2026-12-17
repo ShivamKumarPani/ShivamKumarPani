@@ -34,7 +34,7 @@ Hi, I'm **Shivam Kumar Pani** 👋 — a B.Tech Computer Science & Information T
 I enjoy turning ideas into clean, usable web products. My focus is on **Full Stack Development**, **AI Engineering** and solid **Software Engineering** fundamentals.
  
 ```text
-📍 Location      : Bhubaneswar, Odisha, India
+📍 Location      : Jamshedpur, Jharkahnd, India
 🎓 Education     : B.Tech CSIT — ITER, SOA University
 💼 Roles         : Tech Team Member @ GDGOC SOA ITER
                    Batch Coordinator cum Leader @ NSS Bureau
